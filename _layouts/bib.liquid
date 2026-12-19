@@ -34,6 +34,9 @@
       {{ entry.year }}
       <br>
     {%- endif -%}
+    {%- if entry.toappear -%}
+      [to appear]
+    {%- endif -%}
     {%- if entry.html -%}
       [<a href="{{ entry.html }}" target="_blank" rel="noopener noreferrer">paper</a>]
     {%- endif -%}
